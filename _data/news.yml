@@ -8,13 +8,6 @@
   text_zh: "我们的论文《Hvergelmir: Bridging Request Telemetry and Resource Metrics for Workload-Aware Microservice Anomaly Detection》被 USENIX NSDI 2027 录用。"
   url: "#publications"
 
-- date: "2026 · Dec"
-  date_zh: "2026 · 12"
-  category: "Paper"
-  text: "Our paper \"NetShield: Efficient and Accurate East-West Container Traffic Anomaly Detection Based on Application-Aware Function Graph\" has been accepted at USENIX NSDI 2027."
-  text_zh: "我们的论文《NetShield: Efficient and Accurate East-West Container Traffic Anomaly Detection Based on Application-Aware Function Graph》被 USENIX NSDI 2027 录用。"
-  url: "#publications"
-
 - date: "2026 · Fall"
   date_zh: "2026 · 秋"
   category: "Teaching"
