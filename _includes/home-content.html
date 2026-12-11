@@ -92,7 +92,6 @@
     <div>
       <header class="section-heading"><div><i class="icon icon-book" aria-hidden="true"></i><h2 id="publications-title">{{ ui.publications }}</h2></div>{% if site.author.googlescholar and site.author.googlescholar != '' %}<a class="text-link" href="{{ site.author.googlescholar | escape }}" target="_blank" rel="noopener"><i class="icon icon-scholar" aria-hidden="true"></i>{{ ui.scholar }} <span aria-hidden="true">↗</span></a>{% endif %}</header>
       {% assign years = site.publications | sort: 'date' | reverse | group_by_exp: 'post', 'post.date | date: "%Y"' %}
-      <p class="publication-note"><sup>*</sup> {{ ui.corresponding_author }}</p>
       <div class="publication-groups">
       {% for year in years %}
         <div class="publication-year"><h3>{{ year.name }}</h3><div>
