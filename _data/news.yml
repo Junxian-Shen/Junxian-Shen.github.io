@@ -2,8 +2,13 @@
 # 日期未确认时省略 date，不推测年份；url 可省略，也可用 #teaching 等站内锚点。
 # 基金资助只放在科研项目栏目，不加入 News 或 About。
 - category: "Paper"
-  text: "Hvergelmir and NetShield have been accepted at USENIX NSDI 2027. Junxian Shen is the corresponding author of Hvergelmir."
-  text_zh: "Hvergelmir 和 NetShield 两篇论文被 USENIX NSDI 2027 录用，其中 Hvergelmir 由沈俊贤担任通讯作者。"
+  text: "Our paper \"Hvergelmir: Bridging Request Telemetry and Resource Metrics for Workload-Aware Microservice Anomaly Detection\" has been accepted at USENIX NSDI 2027."
+  text_zh: "我们的论文《Hvergelmir: Bridging Request Telemetry and Resource Metrics for Workload-Aware Microservice Anomaly Detection》被 USENIX NSDI 2027 录用。"
+  url: "#publications"
+
+- category: "Paper"
+  text: "Our paper \"NetShield: Efficient and Accurate East-West Container Traffic Anomaly Detection Based on Application-Aware Function Graph\" has been accepted at USENIX NSDI 2027."
+  text_zh: "我们的论文《NetShield: Efficient and Accurate East-West Container Traffic Anomaly Detection Based on Application-Aware Function Graph》被 USENIX NSDI 2027 录用。"
   url: "#publications"
 
 - date: "2026 · Fall"
